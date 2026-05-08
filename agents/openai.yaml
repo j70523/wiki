@@ -1,0 +1,7 @@
+interface:
+  display_name: "Wiki"
+  short_description: "維護 Obsidian vault 成為 LLM Markdown 維基。"
+  default_prompt: "使用 $wiki 匯入來源、查詢或檢查我的 Obsidian wiki vault。"
+
+policy:
+  allow_implicit_invocation: true
